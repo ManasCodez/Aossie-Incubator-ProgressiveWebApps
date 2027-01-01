@@ -1,0 +1,1 @@
+var e=new URL(`../assets/index.Dth2wg2e.js`,import.meta.url).href;export{e as default};
